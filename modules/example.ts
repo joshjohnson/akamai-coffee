@@ -14,6 +14,6 @@ export default async function policy(
   // configuration
   // See the docs: https://www.zuplo.com/docs/policies/custom-code-inbound
 
-context.log.debug("hello " + request.url)
+context.log.debug("hello 2" + request.url)
   return request;
 }
